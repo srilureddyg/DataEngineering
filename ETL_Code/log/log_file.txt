@@ -1,0 +1,16 @@
+2026-Jan-12:10:44,ETL Job Started
+2026-Jan-12:10:44,Extract phase started
+2026-Jan-12:11:00,Extract phase ended
+2026-Jan-12:11:00,Transform phase started
+2026-Jan-12:11:00,Transform phase ended
+2026-Jan-12:11:00,Load phase started
+2026-Jan-12:11:00,Load phase Ended
+2026-Jan-12:11:00,ETL Job Ended
+2026-Jan-12:12:52,ETL Job Started
+2026-Jan-12:12:52,Extract phase started
+2026-Jan-12:12:54,Extract phase ended
+2026-Jan-12:12:54,Transform phase started
+2026-Jan-12:12:54,Transform phase ended
+2026-Jan-12:12:54,Load phase started
+2026-Jan-12:12:54,Load phase Ended
+2026-Jan-12:12:54,ETL Job Ended
