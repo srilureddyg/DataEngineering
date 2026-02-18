@@ -1,0 +1,12 @@
+# Ignore Python virtual environment
+.venv/
+airflow/logs/*
+airflow/simple_auth_manager_passwords.json.generated
+airflow/airflow.db
+airflow/airflow.cfg
+logs/*
+airflow.cfg
+airflow.db
+INSTRUCTOR.db   
+simple_auth_manager_passwords.json.generated
+airflow/dags/__pycache__/*
